@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-26T17:12:21 CST" name="Surefire suite" finished-at="2026-01-26T17:13:25 CST" duration-ms="63994">
+    <groups>
+      <group name="Purchase">
+        <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:ParampreetParmar.Tests.SubmitOrderTest@d83da2e]" name="submitOrder" class="ParampreetParmar.Tests.SubmitOrderTest"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2026-01-26T17:12:21 CST" name="Surefire test" finished-at="2026-01-26T17:13:25 CST" duration-ms="63994">
+      <class name="ParampreetParmar.Tests.SubmitOrderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:ParampreetParmar.Tests.SubmitOrderTest@d83da2e]" started-at="2026-01-26T17:12:22 CST" name="launchApplication" finished-at="2026-01-26T17:12:28 CST" duration-ms="6307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:ParampreetParmar.Tests.SubmitOrderTest@d83da2e]" started-at="2026-01-26T17:12:28 CST" name="submitOrder" data-provider="getData" finished-at="2026-01-26T17:12:48 CST" duration-ms="20558" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Test123@, email=Parmar.Parampreet@gmail.com, productName=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="closeDown()[pri:0, instance:ParampreetParmar.Tests.SubmitOrderTest@d83da2e]" started-at="2026-01-26T17:12:48 CST" name="closeDown" finished-at="2026-01-26T17:12:49 CST" duration-ms="111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:ParampreetParmar.Tests.SubmitOrderTest@d83da2e]" started-at="2026-01-26T17:12:49 CST" name="launchApplication" finished-at="2026-01-26T17:12:53 CST" duration-ms="4728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:ParampreetParmar.Tests.SubmitOrderTest@d83da2e]" started-at="2026-01-26T17:12:53 CST" name="submitOrder" data-provider="getData" finished-at="2026-01-26T17:13:14 CST" duration-ms="20947" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Test123@, email=Parmar.Parampreet@gmail.com, productName=ADIDAS ORIGINAL}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="closeDown()[pri:0, instance:ParampreetParmar.Tests.SubmitOrderTest@d83da2e]" started-at="2026-01-26T17:13:14 CST" name="closeDown" finished-at="2026-01-26T17:13:14 CST" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:ParampreetParmar.Tests.SubmitOrderTest@d83da2e]" started-at="2026-01-26T17:13:14 CST" name="launchApplication" finished-at="2026-01-26T17:13:19 CST" duration-ms="4568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="OrderHistoryTest()[pri:0, instance:ParampreetParmar.Tests.SubmitOrderTest@d83da2e]" started-at="2026-01-26T17:13:19 CST" name="OrderHistoryTest" finished-at="2026-01-26T17:13:25 CST" depends-on-methods="ParampreetParmar.Tests.SubmitOrderTest.submitOrder" duration-ms="6288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistoryTest -->
+        <test-method is-config="true" signature="closeDown()[pri:0, instance:ParampreetParmar.Tests.SubmitOrderTest@d83da2e]" started-at="2026-01-26T17:13:25 CST" name="closeDown" finished-at="2026-01-26T17:13:25 CST" duration-ms="193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDown -->
+      </class> <!-- ParampreetParmar.Tests.SubmitOrderTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
